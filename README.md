@@ -1,5 +1,9 @@
 # ZMK config for beekeeb Toucan Keyboard
 
+This is my personal fork of ZMK configuration for the beekeeb Toucan Keyboard.
+
+I am using Prospector as a dongle as well, so please see the `prospector-dongle` branch for the Prospector-specific configuration.
+
 [The beekeeb Toucan Keyboard](https://beekeeb.com/toucan-keyboard/) is a wireless split 42-key column‑stagger keyboard that a display and a trackpad, with an aggressive stagger on the pinky columns.
 
 # License
